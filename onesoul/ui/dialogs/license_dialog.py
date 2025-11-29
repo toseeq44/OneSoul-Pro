@@ -1,0 +1,1 @@
+"""License activation dialog (key input)."""
